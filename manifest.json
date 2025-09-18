@@ -1,0 +1,21 @@
+{
+  "name": "Toxic Movie Life",
+  "short_name": "Toxic Movie Life",
+  "start_url": "https://toxicmovielife.jhtone.site/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/Xfq3k5zf/957bbde0-c0e4-42fe-9124-86a572377b85-1.jpg",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://i.ibb.co/1YBBdc34/957bbde0-c0e4-42fe-9124-86a572377b85-2.jpg",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
